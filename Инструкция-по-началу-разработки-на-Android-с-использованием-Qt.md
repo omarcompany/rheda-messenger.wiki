@@ -11,3 +11,8 @@
 sudo snap install android-studio
 ```
 Вместе с Android Studio установятся JDK, SDK и SDK Manager 
+
+Далее открываем настройки SDK в Android Studio:
+```
+File -> Settings -> Appearance & Behavior -> System Settings -> Android SDK
+```
